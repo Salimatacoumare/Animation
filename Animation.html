@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Princesse COUMARE</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    
+    <style>
+        body {
+            background-color: hsl(240, 14%, 97%); 
+            margin: 0;
+            overflow: hidden;
+            position: relative;
+        }
+        svg {
+            display: none; 
+        }
+        #container {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%); 
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-style: italic;
+            font-size: 2.5rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(255, 51, 153, 0.6), 0 0 20px rgba(255, 51, 153, 0.4); 
+            pointer-events: none; 
+            opacity: 0;
+            
+        }
+    </style>
+</head>
+<body>
+
+    <svg width="600" height="552" viewBox="0 0 600 552">
+        <path class="path" d="M300,140 C300,140 240,40 140,40 C40,40 10,130 10,200 C10,320 140,420 300,530 C460,420 590,320 590,200 C590,130 560,40 460,40 C360,40 300,140 300,140 Z"/>
+    </svg>
+    <div id="container">Princesse COUMARE</div>
+
+    <script src="Animation.js"></script>
+</body>
+</html>
